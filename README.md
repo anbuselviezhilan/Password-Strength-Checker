@@ -37,5 +37,5 @@ Test only your own passwords and the practice files. The tool never prints, save
 I learned how password strength is calculated using entropy and common password patterns.
 The most challenging part was identifying sequences and calculating realistic guessing time.
 I also learned how to test python programs and generate reports safely.
-![Practice Password Results](21%20password%20check.png.png)
-![Check Results](15%20of%2015%20pass%20check.png.png)
+![Practice Password Results table](21%20password%20check.png)
+![15 of 15 Check passed](15%20of%2015%20pass%20check.png)
